@@ -1,0 +1,22 @@
+Reference,Component,Value or Part,Notes
+J1,DC input connector,DC POWER,Connector as shown on schematics
+D1,Rectifier diode,1N4007,Series input diode
+C1,Electrolytic capacitor,470 uF,Supply filtering
+C2,Capacitor,100 nF,Decoupling
+R1,Resistor,150 kOhm,LDR divider
+LDR,Photoresistor,LDR,Exact part not specified
+R2,Resistor,15 kOhm,LDR divider
+RV1,Potentiometer,100 kOhm,Adjustable reference
+R3,Resistor,47 kOhm,Signal conditioning
+D2,Rectifier diode,1N4007,Signal conditioning
+R4,Resistor,330 kOhm,Signal conditioning
+C3,Electrolytic capacitor,100 uF,Signal conditioning
+U1:A,Operational amplifier,LM324,LM324 design revision
+U2,Operational amplifier,UA741,Alternative design revision; not used with U1:A
+R5,Resistor,15 kOhm,Transistor base resistor
+Q1,NPN transistor,BC547,Relay driver
+D3,Signal diode,1N4148,Flyback diode as drawn
+R6,Resistor,1 kOhm,LED series resistor
+D4,LED,LED,Status indicator
+RL1,Relay,12 V coil as drawn,Prototype photo appears to show 5 V DC; confirm actual part
+CONTACTS,Terminal block,3-position,Relay contacts
