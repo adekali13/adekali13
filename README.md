@@ -1,8 +1,39 @@
+# Hi, I'm Aymen Dekali
 
-👋 Hi, I’m @adekali13
-👀 I’m interested in electronics and embedded systems, as well as telecommunications technologies like GSM, UMTS, and LTE.
-🌱 I am now an engineer, ready to take on new challenges in electronic systems and embedded systems.
-💞️ I’m looking to collaborate on projects involving microcontroller programming, electronic circuit design, and smart home solutions.
-📫 How to reach me: aymendekali.b3@gmail.com | linkedin.com/in/aymen-dekali-1867121ab
-😄 Pronouns: He/Him
-⚡ Fun fact: I enjoy working on innovative projects such as creating an electronic dusk sensor and developing a smart home system using an ESP32 board.
+**Electronics & Embedded Systems | Hardware Design | PCB Design**
+
+Candidate to the Engineering Profession (**CEP / CPI**) — Ordre des ingénieurs du Québec (OIQ)  
+Montréal, Québec, Canada
+
+## About me
+
+I hold a Master's degree in Electrical Engineering from École de technologie supérieure (ÉTS) in Montréal, and an engineering degree in Electronics and Embedded Systems from the National Polytechnic School of Oran, Algeria.
+
+I currently work as an Electrical Engineering Technician at Smardt in Dorval, Québec. I am looking to grow in embedded firmware, electronic hardware and PCB design, with a focus on practical development, testing and continuous learning.
+
+## Technical interests
+
+| Area | Focus |
+| --- | --- |
+| Embedded systems | C, microcontroller programming, ESP32 |
+| Hardware & PCB design | Electronic circuits, schematic design, PCB development |
+| Digital signal processing | TI C6713, C and assembly, Code Composer Studio |
+| Computer vision | Python, OpenCV, TensorFlow Lite, OCR |
+| Tools & workflow | Git, GitHub, technical documentation |
+
+## Selected projects
+
+| Project | Description |
+| --- | --- |
+| [DSP Programming & Optimization](https://github.com/adekali13/lab3-) | C and assembly implementations of a dot product on TI C6713, exploring instruction-level parallelism, delay slots and loop unrolling. |
+| [Real-Time License Plate Detection](https://github.com/adekali13/Real-Time-Vehicle-License-Plate-Detection-and-SMS-Notification-System) | Educational computer vision prototype combining TensorFlow Lite, OCR, SQLite and optional notification integration. |
+
+## Currently working on
+
+- Strengthening embedded C and microcontroller fundamentals.
+- Deepening my knowledge of electronic hardware and PCB design.
+- Building a documented portfolio of academic and personal electronics projects.
+
+## Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/aymen-dekali-1867121ab/) · [GitHub projects](https://github.com/adekali13?tab=repositories)
