@@ -27,7 +27,7 @@ I currently work as an Electrical Engineering Technician at Smardt in Dorval, Qu
 | --- | --- |
 | [ATmega328P Multifunction Embedded System](https://github.com/adekali13/ATmega328P-Multifunction-Embedded-System) | AVR-based sensor integration, I2C, ADC, PWM motor control and LCD interface on a breadboard prototype. |
 | [LDR Dusk-to-Dawn Switch](https://github.com/adekali13/LDR-Dusk-to-Dawn-Switch) | Analog LDR-based relay controller: Proteus schematics, PCB routing, 3D design and assembled prototype. |
-| [DSP Programming & Optimization](https://github.com/adekali13/lab3-) | C and assembly implementations of a dot product on TI C6713, exploring instruction-level parallelism, delay slots and loop unrolling. |
+| [DSP Programming & Optimization](https://github.com/adekali13/lab3-) | Two TI C6713 DSP labs covering C/assembly interfacing, dot products and cycle-level optimization (649 to 53 cycles in reported CCS profiling). |
 | [Real-Time License Plate Detection](https://github.com/adekali13/Real-Time-Vehicle-License-Plate-Detection-and-SMS-Notification-System) | Educational computer vision prototype combining TensorFlow Lite, OCR, SQLite and optional notification integration. |
 
 ## Currently working on
